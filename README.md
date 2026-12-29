@@ -1,10 +1,6 @@
-<a href="https://github.com/iAppleC#gh-light-mode-only">
-  <img src="https://github-readme-stats.vercel.app/api?username=iAppleC&show_icons=true&hide_border=true&icon_color=586069&title_color=60696f&include_all_commits=true&hide_title=true" align="right" alt="iAppleC's GitHub stats" />
-</a>
-
-<a href="https://github.com/iAppleC#gh-dark-mode-only">
-  <img src="https://github-readme-stats.vercel.app/api?username=iAppleC&show_icons=true&hide_border=true&icon_color=60696f&title_color=8d939d&include_all_commits=true&hide_title=true&bg_color=21262d&text_color=8d939d" align="right" alt="iAppleC's GitHub stats" />
-</a>
+<p align="center">
+  <img src="./datshino-github-banner-1280x420.png" alt="Datshino — Aurora Studio" width="100%" />
+</p>
 
 ### Hi there 👋, I am [iApple Cheats](https://iapplec.com/)
 #### [↑ Expire on 2999.05.19]
