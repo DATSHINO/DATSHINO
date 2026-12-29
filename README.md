@@ -6,8 +6,7 @@
 #### [↑ Expire on 2999.05.19]
 ---
 [![Github Badge](https://img.shields.io/badge/-Website-232323?style=flat-square&logo=Apple&logoColor=white&link=https://iapplec.com/)](https://iapplec.com/)
-[![Github Badge](https://img.shields.io/badge/-Youtube-232323?style=flat-square&logo=Youtube&logoColor=red&link=https://www.youtube.com/@iap-plec)](https://www.youtube.com/@iap-plec)
-[![Github Badge](https://img.shields.io/badge/-Discord-232323?style=flat-square&logo=Discord&logoColor=white&link=https://discord.gg/nAjmbWNKsV)](https://discord.gg/nAjmbWNKsV)
+[![Github Badge](https://img.shields.io/badge/-Youtube-232323?style=flat-square&logo=Youtube&logoColor=red&link=https://www.youtube.com/@iap-plec)](https://www.youtube.com/@datshinoo)
 ![](https://visitor-badge.glitch.me/badge?page_id=csga-ios.visitor-badge)  
 ---
 <!--
